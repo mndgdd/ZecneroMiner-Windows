@@ -4,8 +4,8 @@ Windows desktop mining guide for Zecnero.
 
 ## Download
 
-- **Download ZIP:** [ZecneroMinerWin.zip](https://github.com/mndgdd/ZecneroMiner-Windows/releases/download/v1.0.0/ZecneroMinerWin.zip)
-- **Release page:** [Latest Release](https://github.com/mndgdd/ZecneroMiner-Windows/releases/latest)
+- **Download ZIP:** <a href="https://github.com/mndgdd/ZecneroMiner-Windows/releases/download/v1.0.0/ZecneroMinerWin.zip" target="_blank" rel="noopener noreferrer">ZecneroMinerWin.zip</a>
+- **Release page:** <a href="https://github.com/mndgdd/ZecneroMiner-Windows/releases/latest" target="_blank" rel="noopener noreferrer">Latest Release</a>
 
 ## Usage
 
@@ -25,7 +25,7 @@ After opening the miner, it can continue running when the window is minimized, s
 
 The Windows GUI requires **.NET Framework 4.8**. Windows 10 and Windows 11 usually include it. If the application shows a .NET Framework error, install the official runtime from Microsoft:
 
-- **Download .NET Framework 4.8:** [https://dotnet.microsoft.com/download/dotnet-framework/net48](https://dotnet.microsoft.com/download/dotnet-framework/net48)
+- **Download .NET Framework 4.8:** <a href="https://dotnet.microsoft.com/download/dotnet-framework/net48" target="_blank" rel="noopener noreferrer">https://dotnet.microsoft.com/download/dotnet-framework/net48</a>
 
 | System | Compatibility | Notes |
 |---|---|---|
@@ -45,7 +45,7 @@ The detailed wallet setup steps are below.
 
 Before starting mining, create a Zecnero wallet and copy its receiving address.
 
-Web wallet: [https://wallet.zecnero.org/](https://wallet.zecnero.org/)
+Web wallet: <a href="https://wallet.zecnero.org/" target="_blank" rel="noopener noreferrer">https://wallet.zecnero.org/</a>
 
 The mining payout address is the long `nu1...` string shown on the **Receive** page.
 

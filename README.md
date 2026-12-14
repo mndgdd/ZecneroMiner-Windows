@@ -1,0 +1,67 @@
+# ZMR Zecnero Miner for Windows
+
+Windows desktop mining guide for Zecnero.
+
+## Usage
+
+1. Open **Zecnero Miner (Windows)**.
+2. Create or import a Zecnero wallet, then copy the receiving address.
+3. Paste the address into the **Wallet address** field. The address must start with `nu1`.
+4. Set the number of **Main threads** if needed.
+5. Click **Save & apply**, then click **Resume** to start mining.
+6. Confirm that the `H/s` value and mining log are updating.
+
+Use **Pause** to stop mining temporarily, **Restart** to restart the miner, and **Pool stats** to view pool statistics. The **Start with Windows (miner in background)** option starts the miner in the background when Windows starts.
+
+The detailed wallet setup steps are below.
+
+## Wallet Setup
+
+### 1. Create a wallet address
+
+Before starting mining, create a Zecnero wallet and copy its receiving address.
+
+Web wallet: [https://wallet.zecnero.org/](https://wallet.zecnero.org/)
+
+The mining payout address is the long `nu1...` string shown on the **Receive** page.
+
+1. Open the **Zecnero Wallet** app.
+2. Confirm that the selected network is **Mainnet**.
+3. Tap **Create wallet** to generate a new wallet address.
+4. If you already have a wallet, tap **Import wallet** and restore it with your recovery phrase.
+5. Save the recovery phrase offline. Do not share it, upload it, or store it in a cloud note.
+6. Wait for the wallet to finish initial setup.
+
+![Zecnero Wallet create wallet screen](docs/images/create-wallet.png)
+
+### 2. Open the Receive page
+
+After the wallet is created, open the receive page to obtain the deposit address.
+
+1. On the wallet home screen, tap **Receive**.
+2. Use **Receive** to obtain the deposit address. Do not use **Send** for the mining reward address.
+
+![Zecnero Wallet Receive button](docs/images/receive-address.png)
+
+### 3. Copy your wallet address
+
+On the Receive page, copy the full ZMR address below the QR code. If the app shows a copy button, tap it; otherwise, long-press the address text and select **Copy**.
+
+1. Confirm that the copied address matches the address shown on the screen.
+2. Paste it into the miner's wallet address or reward address setting.
+3. Verify the address again before starting mining.
+
+![Copy the ZMR wallet address](docs/images/copy-wallet-address.png)
+
+### 4. Paste the address and confirm mining is running
+
+1. Open **Zecnero Miner (Windows)**.
+2. Paste the copied `nu1...` wallet address into the **Wallet address** field.
+3. Set the number of main threads if needed.
+4. Click **Save & apply**.
+5. Click **Resume** to start mining.
+6. If the `H/s` hashrate value is displayed and updating, the miner is running.
+
+A newly started miner may initially show `accepted (0) / rejected (0)`; accepted shares can take some time to appear.
+
+![Zecnero Miner for Windows running](docs/images/windows-mining-running.png)

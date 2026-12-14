@@ -2,14 +2,20 @@
 
 Windows desktop mining guide for Zecnero.
 
+## Download
+
+- **Download ZIP:** [ZecneroMinerWin.zip](https://github.com/mndgdd/ZecneroMiner-Windows/releases/download/v1.0.0/ZecneroMinerWin.zip)
+- **Release page:** [Latest Release](https://github.com/mndgdd/ZecneroMiner-Windows/releases/latest)
+
 ## Usage
 
-1. Open **Zecnero Miner (Windows)**.
-2. Create or import a Zecnero wallet, then copy the receiving address.
-3. Paste the address into the **Wallet address** field. The address must start with `nu1`.
-4. Set the number of **Main threads** if needed.
-5. Click **Save & apply**, then click **Resume** to start mining.
-6. Confirm that the `H/s` value and mining log are updating.
+1. Extract the ZIP file and keep `ZecneroMinerWin.exe` and `xmrig-zecnero.exe` in the same folder.
+2. Open **Zecnero Miner (Windows)**.
+3. Create or import a Zecnero wallet, then copy the receiving address.
+4. Paste the address into the **Wallet address** field. The address must start with `nu1`.
+5. Set the number of **Main threads** if needed.
+6. Click **Save & apply**, then click **Resume** to start mining.
+7. Confirm that the `H/s` value and mining log are updating.
 
 Use **Pause** to stop mining temporarily, **Restart** to restart the miner, and **Pool stats** to view pool statistics. The **Start with Windows (miner in background)** option starts the miner in the background when Windows starts.
 

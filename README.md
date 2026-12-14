@@ -63,7 +63,7 @@ The mining payout address is the long `nu1...` string shown on the **Receive** p
 After the wallet is created, open the receive page to obtain the deposit address.
 
 1. On the wallet home screen, tap **Receive**.
-2. Use **Receive** to obtain the deposit address. Do not use **Send** for the mining reward address.
+2. Use **Receive** to obtain the deposit address.
 
 ![Zecnero Wallet Receive button](docs/images/receive-address.png)
 
@@ -90,7 +90,7 @@ On the Receive page, copy the full ZMR address below the QR code. If the app sho
 
 ## Important Notes
 
-- The payout address must be the full `nu1...` address shown on the wallet **Receive** page. Do not use the **Send** address.
+- The payout address must be the full `nu1...` address shown on the wallet **Receive** page.
 - Save the wallet recovery phrase offline. Do not share it, upload it, or store it in a cloud note.
 - If an `H/s` hashrate value is displayed and updating, the miner is running.
 - Keep `ZecneroMinerWin.exe` and `xmrig-zecnero.exe` in the same folder after extraction.

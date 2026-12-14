@@ -7,39 +7,7 @@ Windows desktop mining guide for Zecnero.
 - **Download ZIP:** <a href="https://github.com/mndgdd/ZecneroMiner-Windows/releases/download/v1.0.0/ZecneroMinerWin.zip" target="_blank" rel="noopener noreferrer">ZecneroMinerWin.zip</a>
 - **Release page:** <a href="https://github.com/mndgdd/ZecneroMiner-Windows/releases/latest" target="_blank" rel="noopener noreferrer">Latest Release</a>
 
-## Usage
-
-1. Extract the ZIP file and keep `ZecneroMinerWin.exe` and `xmrig-zecnero.exe` in the same folder.
-2. Open **Zecnero Miner (Windows)**.
-3. Create or import a Zecnero wallet, then copy the receiving address.
-4. Paste the address into the **Wallet address** field. The address must start with `nu1`.
-5. Set the number of **Main threads** if needed.
-6. Click **Save & apply**, then click **Resume** to start mining.
-7. Confirm that the `H/s` value and mining log are updating.
-
-Use **Pause** to stop mining temporarily, **Restart** to restart the miner, and **Pool stats** to view pool statistics. The **Start with Windows (miner in background)** option starts the miner in the background when Windows starts.
-
-After opening the miner, it can continue running when the window is minimized, so other applications can be used while mining.
-
-## System Compatibility
-
-The Windows GUI requires **.NET Framework 4.8**. Windows 10 and Windows 11 usually include it. If the application shows a .NET Framework error, install the official runtime from Microsoft:
-
-- **Download .NET Framework 4.8:** <a href="https://dotnet.microsoft.com/download/dotnet-framework/net48" target="_blank" rel="noopener noreferrer">https://dotnet.microsoft.com/download/dotnet-framework/net48</a>
-
-| System | Compatibility | Notes |
-|---|---|---|
-| Windows 10 / Windows 11 64-bit | ✅ Supported | .NET Framework 4.8 is included. Extract the ZIP and run the miner. |
-| Windows 7 SP1 64-bit | ⚠️ Untested | .NET Framework 4.8 and the SHA-2 code-signing update are required. The miner may also require the Visual C++ runtime. |
-| Windows 8 / Windows 8.1 64-bit | ⚠️ Untested | .NET Framework 4.8 is required. |
-| Windows Server 2016 or later, 64-bit | ⚠️ Generally works | .NET Framework 4.8 is required. |
-| Any 32-bit Windows system (`x86`) | ❌ Not supported | The miner is compiled for `x86_64`. Each RandomX process requires about 2.3 GB of memory, and the 32-bit address space is insufficient. |
-| Windows XP / Windows Vista | ❌ Not supported | .NET Framework 4.8 and the required core dependencies are not available. |
-| ARM Windows | ⚠️ Windows 11 ARM only | It can run through x64 emulation, but performance is poor and the configuration has not been tested. |
-
-The detailed wallet setup steps are below.
-
-## Wallet Setup
+## Tutorial
 
 ### 1. Create a wallet address
 
@@ -79,14 +47,31 @@ On the Receive page, copy the full ZMR address below the QR code. If the app sho
 
 ### 4. Paste the address and confirm mining is running
 
-1. Open **Zecnero Miner (Windows)**.
-2. Paste the copied `nu1...` wallet address into the **Wallet address** field.
-3. Set the number of main threads if needed.
-4. Click **Save & apply**.
-5. Click **Resume** to start mining.
-6. If the `H/s` hashrate value is displayed and updating, the miner is running.
+1. Extract the ZIP file and keep `ZecneroMinerWin.exe` and `xmrig-zecnero.exe` in the same folder.
+2. Open **Zecnero Miner (Windows)**.
+3. Paste the copied `nu1...` wallet address into the **Wallet address** field.
+4. Set the number of main threads if needed.
+5. Click **Save & apply**.
+6. Click **Resume** to start mining.
+7. If the `H/s` hashrate value is displayed and updating, the miner is running.
 
 ![Zecnero Miner for Windows running](docs/images/windows-mining-running.png)
+
+## System Compatibility
+
+The Windows GUI requires **.NET Framework 4.8**. Windows 10 and Windows 11 usually include it. If the application shows a .NET Framework error, install the official runtime from Microsoft:
+
+- **Download .NET Framework 4.8:** <a href="https://dotnet.microsoft.com/download/dotnet-framework/net48" target="_blank" rel="noopener noreferrer">https://dotnet.microsoft.com/download/dotnet-framework/net48</a>
+
+| System | Compatibility | Notes |
+|---|---|---|
+| Windows 10 / Windows 11 64-bit | ✅ Supported | .NET Framework 4.8 is included. Extract the ZIP and run the miner. |
+| Windows 7 SP1 64-bit | ⚠️ Untested | .NET Framework 4.8 and the SHA-2 code-signing update are required. The miner may also require the Visual C++ runtime. |
+| Windows 8 / Windows 8.1 64-bit | ⚠️ Untested | .NET Framework 4.8 is required. |
+| Windows Server 2016 or later, 64-bit | ⚠️ Generally works | .NET Framework 4.8 is required. |
+| Any 32-bit Windows system (`x86`) | ❌ Not supported | The miner is compiled for `x86_64`. Each RandomX process requires about 2.3 GB of memory, and the 32-bit address space is insufficient. |
+| Windows XP / Windows Vista | ❌ Not supported | .NET Framework 4.8 and the required core dependencies are not available. |
+| ARM Windows | ⚠️ Windows 11 ARM only | It can run through x64 emulation, but performance is poor and the configuration has not been tested. |
 
 ## Important Notes
 

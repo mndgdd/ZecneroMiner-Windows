@@ -1,0 +1,23 @@
+# Build artifacts and local signing files
+*.exe
+*.dll
+*.pdb
+*.zip
+*.7z
+*.keystore
+*.jks
+*.p12
+*.pem
+
+# Build directories
+build/
+dist/
+out/
+target/
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.idea/
+*.iml
+.vscode/

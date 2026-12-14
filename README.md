@@ -21,6 +21,22 @@ Use **Pause** to stop mining temporarily, **Restart** to restart the miner, and 
 
 After opening the miner, it can continue running when the window is minimized, so other applications can be used while mining.
 
+## System Compatibility
+
+The Windows GUI requires **.NET Framework 4.8**. Windows 10 and Windows 11 usually include it. If the application shows a .NET Framework error, install the official runtime from Microsoft:
+
+- **Download .NET Framework 4.8:** [https://dotnet.microsoft.com/download/dotnet-framework/net48](https://dotnet.microsoft.com/download/dotnet-framework/net48)
+
+| System | Compatibility | Notes |
+|---|---|---|
+| Windows 10 / Windows 11 64-bit | ✅ Supported | .NET Framework 4.8 is included. Extract the ZIP and run the miner. |
+| Windows 7 SP1 64-bit | ⚠️ Untested | .NET Framework 4.8 and the SHA-2 code-signing update are required. The miner may also require the Visual C++ runtime. |
+| Windows 8 / Windows 8.1 64-bit | ⚠️ Untested | .NET Framework 4.8 is required. |
+| Windows Server 2016 or later, 64-bit | ⚠️ Generally works | .NET Framework 4.8 is required. |
+| Any 32-bit Windows system (`x86`) | ❌ Not supported | The miner is compiled for `x86_64`. Each RandomX process requires about 2.3 GB of memory, and the 32-bit address space is insufficient. |
+| Windows XP / Windows Vista | ❌ Not supported | .NET Framework 4.8 and the required core dependencies are not available. |
+| ARM Windows | ⚠️ Windows 11 ARM only | It can run through x64 emulation, but performance is poor and the configuration has not been tested. |
+
 The detailed wallet setup steps are below.
 
 ## Wallet Setup

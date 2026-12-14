@@ -19,6 +19,8 @@ Windows desktop mining guide for Zecnero.
 
 Use **Pause** to stop mining temporarily, **Restart** to restart the miner, and **Pool stats** to view pool statistics. The **Start with Windows (miner in background)** option starts the miner in the background when Windows starts.
 
+After opening the miner, it can continue running when the window is minimized, so other applications can be used while mining.
+
 The detailed wallet setup steps are below.
 
 ## Wallet Setup
@@ -71,3 +73,11 @@ On the Receive page, copy the full ZMR address below the QR code. If the app sho
 A newly started miner may initially show `accepted (0) / rejected (0)`; accepted shares can take some time to appear.
 
 ![Zecnero Miner for Windows running](docs/images/windows-mining-running.png)
+
+## Important Notes
+
+- The payout address must be the full `nu1...` address shown on the wallet **Receive** page. Do not use the **Send** address.
+- Save the wallet recovery phrase offline. Do not share it, upload it, or store it in a cloud note.
+- A newly started miner may initially show `accepted (0) / rejected (0)`; accepted shares can take some time to appear.
+- If an `H/s` hashrate value is displayed and updating, the miner is running.
+- Keep `ZecneroMinerWin.exe` and `xmrig-zecnero.exe` in the same folder after extraction.

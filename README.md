@@ -2,10 +2,31 @@
 
 Windows desktop mining guide for Zecnero.
 
+## About ZMR
+
+Zecnero (ZMR) is a fair-launch, CPU-mined privacy proof-of-work coin. Its mainnet launched on **December 12, 2026 at 16:00 UTC**; the testnet had been live since September 24, 2026.
+
+- **Technology:** Zecnero is a fork of Zcash's Rust node Zebra and uses Zcash shielded addresses and zero-knowledge proofs. Payments are Orchard-only; mining rewards are the main transparent exception and must be shielded before they can be spent.
+- **Mining algorithm:** RandomX v2 with Zecnero's own salt, `rx/zecnero2`. It is designed for ordinary CPUs, so a desktop or laptop CPU can mine without an ASIC or GPU.
+- **Supply:** The target cap is about 21 million ZMR. The protocol's final issuance is `20,999,993.5652 ZMR` after 30 halvings. The initial block reward is `6.25 ZMR`, halving every `1,680,000` blocks.
+- **Early issuance:** Shortly after launch, only about 17,000 ZMR had been issued. At block `2,840`, total block subsidy was approximately `17,750 ZMR`, including the 3% founder stream; the miner share before pool fees was approximately `17,218 ZMR`.
+- **Mining estimate:** An early-network estimate is about **0.2 ZMR per day per 1 kH/s**, before pool fees and difficulty changes. Actual earnings vary with network hashrate, difficulty, pool fees, uptime, and hardware efficiency.
+
+Official resources:
+
+- Website: <a href="https://zecnero.org/" target="_blank" rel="noopener noreferrer">https://zecnero.org/</a>
+- Miner source: <a href="https://gitlab.com/zecnero/xmrig-zecnero" target="_blank" rel="noopener noreferrer">https://gitlab.com/zecnero/xmrig-zecnero</a>
+
 ## Download
 
 - **Download ZIP:** <a href="https://github.com/mndgdd/ZecneroMiner-Windows/releases/download/v1.0.0/ZecneroMinerWin.zip" target="_blank" rel="noopener noreferrer">ZecneroMinerWin.zip</a>
 - **Release page:** <a href="https://github.com/mndgdd/ZecneroMiner-Windows/releases/latest" target="_blank" rel="noopener noreferrer">Latest Release</a>
+
+## Supported Languages
+
+The miner interface includes:
+
+English, Español, Français, Deutsch, Português, Русский, 简体中文, 繁體中文, 日本語, 한국어, العربية, हिन्दी, Türkçe, Tiếng Việt, Bahasa Indonesia, Italiano, Nederlands, Polski, ไทย.
 
 ## Tutorial
 

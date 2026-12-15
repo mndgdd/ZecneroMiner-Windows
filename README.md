@@ -73,6 +73,8 @@ On the Receive page, copy the full ZMR address below the QR code. If the app sho
 
 ![Zecnero Miner for Windows running](docs/images/windows-mining-running.png)
 
+After opening the miner, it can continue running when the application window is minimized, so other applications can be used while mining.
+
 ## System Compatibility
 
 The Windows GUI requires **.NET Framework 4.8**. Windows 10 and Windows 11 usually include it. If the application shows a .NET Framework error, install the official runtime from Microsoft:

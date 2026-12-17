@@ -75,7 +75,7 @@ On the Receive page, copy the full ZMR address below the QR code. If the app sho
 
 After opening the miner, it can continue running when the application window is minimized, so other applications can be used while mining.
 
-Opening other programs will slow the miner down and reduce the displayed H/s, because every running program shares the same CPU. The hashrate is most stable when the miner is the only program actively running. If the H/s drops while another program is open, close that program and return to the miner to restore the hashrate.
+Opening other programs will slow the miner down and reduce the displayed H/s, because every running program shares the same CPU. This is normal behavior. If the hashrate drops after opening another program, close that program and return to the miner to restore the hashrate. The hashrate is most stable when the miner is the only program actively running.
 
 ### Payout
 
@@ -101,7 +101,7 @@ The Windows GUI requires **.NET Framework 4.8**. Windows 10 and Windows 11 usual
 
 - The payout address must be the full `nu1...` address shown on the wallet **Receive** page.
 - Rewards are paid automatically when the accumulated balance reaches **0.5 ZMR**; no manual withdrawal is needed.
-- Other programs share the CPU and can lower the H/s; keep the miner as the only active program for the most stable hashrate.
+- A lower H/s after opening other programs is normal because they share the CPU; close the other program and return to the miner to restore the hashrate.
 - Save the wallet recovery phrase offline. Do not share it, upload it, or store it in a cloud note.
 - If an `H/s` hashrate value is displayed and updating, the miner is running.
 - Keep `ZecneroMinerWin.exe` and `xmrig-zecnero.exe` in the same folder after extraction.

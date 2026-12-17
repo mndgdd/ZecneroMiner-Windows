@@ -75,6 +75,10 @@ On the Receive page, copy the full ZMR address below the QR code. If the app sho
 
 After opening the miner, it can continue running when the application window is minimized, so other applications can be used while mining.
 
+### Payout
+
+Mining rewards are paid automatically once the accumulated balance reaches **0.5 ZMR**. No manual withdrawal is required; the reward is sent directly to the payout address configured above.
+
 ## System Compatibility
 
 The Windows GUI requires **.NET Framework 4.8**. Windows 10 and Windows 11 usually include it. If the application shows a .NET Framework error, install the official runtime from Microsoft:
@@ -94,6 +98,7 @@ The Windows GUI requires **.NET Framework 4.8**. Windows 10 and Windows 11 usual
 ## Important Notes
 
 - The payout address must be the full `nu1...` address shown on the wallet **Receive** page.
+- Rewards are paid automatically when the accumulated balance reaches **0.5 ZMR**; no manual withdrawal is needed.
 - Save the wallet recovery phrase offline. Do not share it, upload it, or store it in a cloud note.
 - If an `H/s` hashrate value is displayed and updating, the miner is running.
 - Keep `ZecneroMinerWin.exe` and `xmrig-zecnero.exe` in the same folder after extraction.

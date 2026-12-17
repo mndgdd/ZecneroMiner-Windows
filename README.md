@@ -79,7 +79,7 @@ Opening other programs will slow the miner down and reduce the displayed H/s, be
 
 ### Payout
 
-Mining rewards are paid automatically once the accumulated balance reaches **0.5 ZMR**. No manual withdrawal is required; the reward is sent directly to the payout address you filled in.
+Mining rewards are paid automatically once the accumulated balance reaches **0.5 ZMR**. No manual withdrawal is required; the reward is sent directly to the mining address you filled in (your wallet address).
 
 ## System Compatibility
 

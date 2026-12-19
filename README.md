@@ -14,7 +14,7 @@ Zecnero (ZMR) is a fair-launch, CPU-mined privacy proof-of-work coin. Its mainne
 
 ## Download
 
-- **Download ZIP:** <a href="https://github.com/mndgdd/ZecneroMiner-Windows/releases/download/v1.0.1/ZecneroMinerWin.zip" target="_blank" rel="noopener noreferrer">ZecneroMinerWin.zip</a>
+- **Download ZIP:** <a href="https://github.com/mndgdd/ZecneroMiner-Windows/releases/latest/download/ZecneroMinerWin.zip" target="_blank" rel="noopener noreferrer">ZecneroMinerWin.zip</a>
 - **Release page:** <a href="https://github.com/mndgdd/ZecneroMiner-Windows/releases/latest" target="_blank" rel="noopener noreferrer">Latest Release</a>
 
 ## Supported Languages

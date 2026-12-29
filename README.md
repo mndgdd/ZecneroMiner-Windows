@@ -79,7 +79,7 @@ Opening other programs will slow the miner down and reduce the displayed H/s, be
 
 ### Payout
 
-Mining rewards are paid automatically once the accumulated balance reaches **0.5 ZMR**. No manual withdrawal is required; the reward is sent directly to the mining address you filled in (your wallet address).
+Mining rewards are paid automatically once the accumulated balance reaches the selected pool threshold: **0.01 ZMR** on Suprnova (the default pool) or **0.5 ZMR** on the official pool. No manual withdrawal is required; the reward is sent directly to the mining address you filled in (your wallet address).
 
 ## System Compatibility
 
@@ -100,7 +100,7 @@ The Windows GUI requires **.NET Framework 4.8**. Windows 10 and Windows 11 usual
 ## Important Notes
 
 - The payout address must be the full `nu1...` address shown on the wallet **Receive** page.
-- Rewards are paid automatically when the accumulated balance reaches **0.5 ZMR**; no manual withdrawal is needed.
+- Rewards are paid automatically once the accumulated balance reaches the selected pool threshold (**0.01 ZMR** on Suprnova, the default, or **0.5 ZMR** on the official pool); no manual withdrawal is needed.
 - A lower H/s after opening other programs is normal because they share the CPU; close the other program and return to the miner to restore the hashrate.
 - Back up the 24-word recovery phrase offline, preferably by hand on paper or in a notebook. If stored as a file, write the 24 words into a `.txt`, encrypt it in a password-protected ZIP before uploading to cloud drives, use a long memorable password to avoid forgetting it, test opening the ZIP with the password multiple times, and keep the encrypted ZIP on different cloud drives or other storage locations to avoid forgetting the recovery phrase. Never share the phrase or upload an unencrypted file.
 - If an `H/s` hashrate value is displayed and updating, the miner is running.
